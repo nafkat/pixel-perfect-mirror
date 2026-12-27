@@ -86,7 +86,12 @@ function Contact() {
             {/* TODO: replace placeholder contact details */}
             <ul className="space-y-5 text-lg">
               <li className="flex gap-4"><MapPin className="mt-1 size-5 text-primary" /> [TODO: Address]</li>
-              <li className="flex gap-4"><Mail className="mt-1 size-5 text-primary" /> [TODO: email@bollardpull.com]</li>
+              <li className="flex gap-4">
+                <Mail className="mt-1 size-5 text-primary" />
+                <a href="mailto:info@bollardpulltest.com" className="transition-colors hover:text-primary">
+                  info@bollardpulltest.com
+                </a>
+              </li>
               <li className="flex gap-4"><Phone className="mt-1 size-5 text-primary" /> [TODO: +30 XXX XXX XXXX]</li>
             </ul>
           </div>
