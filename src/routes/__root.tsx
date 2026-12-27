@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "BollardPull — Bollard Load Testing" },
-      { name: "description", content: "Proof load testing of mooring bollards up to 125 tonnes." },
+      { name: "description", content: "Proof load testing of mooring bollards up to a maximum test load of 250 tonnes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

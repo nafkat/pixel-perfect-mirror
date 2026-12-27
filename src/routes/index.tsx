@@ -14,9 +14,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "BollardPull — Proof. Not Promises. | Bollard Load Testing" },
-      { name: "description", content: "Mooring bollard proof load testing up to 125 tonnes, on-site at your quayside or in our Test Centre." },
+      { name: "description", content: "Mooring bollard proof load testing up to a maximum test load of 250 tonnes, on-site at your quayside or in our Test Centre." },
       { property: "og:title", content: "BollardPull — Proof. Not Promises." },
-      { property: "og:description", content: "Mooring bollard proof load testing up to 125 tonnes, on-site or in our Test Centre." },
+      { property: "og:description", content: "Mooring bollard proof load testing up to a maximum test load of 250 tonnes, on-site or in our Test Centre." },
     ],
   }),
   component: Home,
@@ -35,7 +35,7 @@ function Home() {
         <div className="bg-overlay-hero absolute inset-0" />
         <div className="relative mx-auto w-full max-w-7xl px-6 pt-24">
           <Reveal>
-            <p className="eyebrow mb-8">BollardPull · 125 t · EN / EL</p>
+            <p className="eyebrow mb-8">BollardPull · 250 t · EN / EL</p>
             <h1 className="font-display max-w-6xl text-6xl font-black sm:text-8xl lg:text-[9.5rem]">{t(hero.title)}</h1>
           </Reveal>
           <Reveal delay={300}>

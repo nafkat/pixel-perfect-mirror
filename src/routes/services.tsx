@@ -11,10 +11,10 @@ import { GradedImage } from "@/components/site/Media";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Bollard Pull Testing to 125 t | BollardPull" },
-      { name: "description", content: "Real-world pull testing of mooring bollards to your specified load and angle, or 10% above rated capacity." },
+      { title: "Services — Bollard Pull Testing to 250 t | BollardPull" },
+      { name: "description", content: "Real-world pull testing of mooring bollards to your specified load and angle, or 10% above rated capacity where applicable, within the 250-tonne maximum test load." },
       { property: "og:title", content: "BollardPull Services" },
-      { property: "og:description", content: "Real-world bollard pull testing up to 125 tonnes at combined angles." },
+      { property: "og:description", content: "Real-world bollard pull testing up to a maximum test load of 250 tonnes at combined angles." },
     ],
   }),
   component: Services,
@@ -23,13 +23,13 @@ export const Route = createFileRoute("/services")({
 const c = {
   title: { en: "Certainty, measured in tonnes.", el: "Βεβαιότητα, μετρημένη σε τόνους." },
   intro: {
-    en: "BollardPull provides the highest level of validation of bollard load capacity through physical pull testing on your berth. Set the target yourself — a specific load at a specific angle — or simply ask us to prove 110% of the rated figure.",
-    el: "Η BollardPull παρέχει το υψηλότερο επίπεδο επαλήθευσης της ικανότητας φορτίου των πασσάλων μέσω φυσικής δοκιμής έλξης στην προβλήτα σας. Ορίστε εσείς τον στόχο — συγκεκριμένο φορτίο σε συγκεκριμένη γωνία — ή απλώς ζητήστε μας να αποδείξουμε το 110% της ονομαστικής τιμής.",
+    en: "BollardPull provides the highest level of validation of bollard load capacity through physical pull testing on your berth. Set the target yourself — a specific load at a specific angle — or ask us to prove 110% of the rated figure, provided the required load remains within our 250-tonne maximum test load.",
+    el: "Η BollardPull παρέχει το υψηλότερο επίπεδο επαλήθευσης της ικανότητας φορτίου των δεστρών μέσω φυσικής δοκιμής έλξης στην προβλήτα σας. Ορίστε εσείς τον στόχο — συγκεκριμένο φορτίο σε συγκεκριμένη γωνία — ή ζητήστε μας να αποδείξουμε το 110% της ονομαστικής τιμής, εφόσον το απαιτούμενο φορτίο παραμένει εντός του μέγιστου ορίου δοκιμής των 250 τόνων.",
   },
   castTitle: { en: "The problem with castings", el: "Το πρόβλημα με τα χυτά" },
   castBody: {
     en: "Bollards are castings, traded through suppliers. Casting quality — shrinkage, porosity, inclusions, metal composition — varies. We are not casting experts. But we can prove what a bollard actually holds.",
-    el: "Οι πάσσαλοι είναι χυτά προϊόντα που διακινούνται μέσω προμηθευτών. Η ποιότητα χύτευσης — συρρίκνωση, πορώδες, εγκλείσματα, σύσταση μετάλλου — ποικίλλει. Δεν είμαστε ειδικοί στη χύτευση. Μπορούμε όμως να αποδείξουμε τι πραγματικά αντέχει ένας πάσσαλος.",
+    el: "Οι δέστρες είναι χυτά προϊόντα που διακινούνται μέσω προμηθευτών. Η ποιότητα χύτευσης — συρρίκνωση, πορώδες, εγκλείσματα, σύσταση μετάλλου — ποικίλλει. Δεν είμαστε ειδικοί στη χύτευση. Μπορούμε όμως να αποδείξουμε τι πραγματικά αντέχει μια δέστρα.",
   },
   castTags: { en: ["Shrinkage", "Porosity", "Inclusions", "Composition"], el: ["Συρρίκνωση", "Πορώδες", "Εγκλείσματα", "Σύσταση"] },
   qTitle: { en: "Four questions you should ask yourself", el: "Τέσσερις ερωτήσεις που πρέπει να θέσετε" },
@@ -41,9 +41,9 @@ const c = {
       "Were you advised of the correct torque settings and preloading of the anchor bolts to prevent movement under load?",
     ],
     el: [
-      "Πώς γνωρίζετε ότι πάσσαλοι που εγκαταστάθηκαν πριν από 50+ χρόνια είναι κατάλληλοι για σύγχρονα πλοία και τις απότομες γωνίες των σχοινιών τους;",
+      "Πώς γνωρίζετε ότι δέστρες που εγκαταστάθηκαν πριν από 50+ χρόνια είναι κατάλληλες για σύγχρονα πλοία και τις απότομες γωνίες των σχοινιών τους;",
       "Σας παρείχε ο προμηθευτής πρότυπα σχεδιασμού, υπολογισμούς και ελέγχους του σώματος και της αγκύρωσης, για όλες τις συνδυασμένες γωνίες και συντελεστές φορτίου;",
-      "Νέα θέση πρόσδεσης, νέοι πάσσαλοι, ελάχιστη τεκμηρίωση — πώς μπορείτε να είστε σίγουροι για την προέλευση και την ποιότητά τους;",
+      "Νέα θέση πρόσδεσης, νέες δέστρες, ελάχιστη τεκμηρίωση — πώς μπορείτε να είστε σίγουροι για την προέλευση και την ποιότητά τους;",
       "Σας υποδείχθηκαν οι σωστές ροπές σύσφιξης και η προένταση των κοχλιών αγκύρωσης ώστε να αποφευχθεί μετακίνηση υπό φορτίο;",
     ],
   },
@@ -53,8 +53,8 @@ const c = {
   },
   capTitle: { en: "Capability", el: "Δυνατότητες" },
   capBody: {
-    en: "An adaptable test rig pulling up to 125 tonnes at combined vertical and horizontal angles — replicating the real geometry of a ship's mooring line.",
-    el: "Προσαρμόσιμη διάταξη δοκιμών με έλξη έως 125 τόνους σε συνδυασμένες κατακόρυφες και οριζόντιες γωνίες — αναπαράγοντας την πραγματική γεωμετρία του σχοινιού πρόσδεσης.",
+    en: "An adaptable test rig applying up to 250 tonnes of test load at combined vertical and horizontal angles — replicating the real geometry of a ship's mooring line.",
+    el: "Προσαρμόσιμη διάταξη δοκιμών με μέγιστο φορτίο έλξης έως 250 τόνους σε συνδυασμένες κατακόρυφες και οριζόντιες γωνίες — αναπαράγοντας την πραγματική γεωμετρία του σχοινιού πρόσδεσης.",
   },
   elev: { en: "Elevation — vertical range", el: "Τομή — κατακόρυφο εύρος" },
   plan: { en: "Plan — horizontal range", el: "Κάτοψη — οριζόντιο εύρος" },

@@ -11,9 +11,9 @@ export const Route = createFileRoute("/test-centre")({
   head: () => ({
     meta: [
       { title: "Test Centre — Witness Bollard Testing | BollardPull" },
-      { name: "description", content: "Witness bollard proof load testing first-hand at the BollardPull Test Centre, to rated capacity or 10% beyond." },
+      { name: "description", content: "Witness bollard proof load testing first-hand at the BollardPull Test Centre, to rated capacity or 10% beyond where applicable, within the 250-tonne maximum test load." },
       { property: "og:title", content: "BollardPull Test Centre" },
-      { property: "og:description", content: "Witness bollard testing first-hand, to rated capacity or +10%." },
+      { property: "og:description", content: "Witness bollard testing first-hand, to rated capacity or +10% where applicable, within the 250-tonne maximum test load." },
     ],
   }),
   component: TestCentre,
@@ -22,8 +22,8 @@ export const Route = createFileRoute("/test-centre")({
 const c = {
   title: { en: "See it hold.", el: "Δείτε το να αντέχει." },
   body: {
-    en: "See the proof with your own eyes. Bring your surveyor or your insurer to our Test Centre, where new or removed bollards are anchored to an adaptable test bed and taken to rated working load — or beyond.",
-    el: "Δείτε την απόδειξη με τα μάτια σας. Φέρτε τον επιθεωρητή ή τον ασφαλιστή σας στο Test Centre μας, όπου νέοι ή αφαιρεμένοι πάσσαλοι αγκυρώνονται σε προσαρμόσιμη κλίνη δοκιμών και φτάνουν στο ονομαστικό φορτίο λειτουργίας — ή πιο πέρα.",
+    en: "See the proof with your own eyes. Bring your surveyor or your insurer to our Test Centre, where new or removed bollards are anchored to an adaptable test bed and taken to rated working load — or beyond, where applicable. All testing remains within our 250-tonne maximum test load.",
+    el: "Δείτε την απόδειξη με τα μάτια σας. Φέρτε τον επιθεωρητή ή τον ασφαλιστή σας στο Test Centre μας, όπου νέες ή αφαιρεμένες δέστρες αγκυρώνονται σε προσαρμόσιμη κλίνη δοκιμών και φτάνουν στο ονομαστικό φορτίο λειτουργίας — ή πιο πέρα, όπου εφαρμόζεται. Όλες οι δοκιμές παραμένουν εντός του μέγιστου ορίου δοκιμής των 250 τόνων.",
   },
 };
 

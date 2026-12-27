@@ -27,7 +27,7 @@ export function AngleDiagram({ className }: { className?: string }) {
         <text x="330" y="345">SEAWARD →</text>
       </g>
       <g className="fill-primary font-mono" fontSize="12" letterSpacing="2">
-        <text x="20" y="40">125 t</text>
+        <text x="20" y="40">250 t</text>
       </g>
       <g className="stroke-steel/60" strokeWidth="1">
         <path d="M20 50 H90" />

@@ -57,13 +57,13 @@ export const chapterBackgrounds: Record<Chapter["slug"], string> = {
 /** Extra image on each chapter page. "full" = full-width cinematic, "inline" = smaller within content. */
 export const chapterImages: Record<Chapter["slug"], MediaImage & { layout: "full" | "inline" }> = {
   // TODO: replace with real photo of a ship moored to an old bollard
-  why: { layout: "inline", src: whyInline, alt: { en: "Old bollard holding a modern ship", el: "Παλιός πάσσαλος που συγκρατεί σύγχρονο πλοίο" } },
+  why: { layout: "inline", src: whyInline, alt: { en: "Old bollard holding a modern ship", el: "Παλιά δέστρα που συγκρατεί σύγχρονο πλοίο" } },
   // TODO: replace with real photo of the rig pulling at the quayside
-  how: { layout: "full", src: rigQuayside, alt: { en: "Test rig pulling a bollard at the quayside", el: "Διάταξη δοκιμών σε έλξη πασσάλου στην προβλήτα" } },
+  how: { layout: "full", src: rigQuayside, alt: { en: "Test rig pulling a bollard at the quayside", el: "Διάταξη δοκιμών σε έλξη δέστρας στην προβλήτα" } },
   // TODO: replace with real photo of the ballistic enclosure / control van
   safety: { layout: "full", src: safetyEnclosure, alt: { en: "Ballistic enclosure and control van", el: "Θωρακισμένο περίβλημα και όχημα ελέγχου" } },
   // TODO: replace with real Test Centre test-bed photo
-  "in-house": { layout: "inline", src: inhouseInline, alt: { en: "Bollard bolted to the Test Centre test bed", el: "Πάσσαλος βιδωμένος στην κλίνη δοκιμών" } },
+  "in-house": { layout: "inline", src: inhouseInline, alt: { en: "Bollard bolted to the Test Centre test bed", el: "Δέστρα βιδωμένη στην κλίνη δοκιμών" } },
 };
 
 // TODO: replace with real capability photos
@@ -76,10 +76,10 @@ export const capabilityImages: MediaImage[] = [
 // TODO: replace with real Test Centre photos (6 slots)
 export const testCentreGallery: MediaImage[] = [
   { src: g1, alt: { en: "Hydraulic cylinder under load", el: "Υδραυλικός κύλινδρος υπό φορτίο" } },
-  { src: g2, alt: { en: "New bollards awaiting test", el: "Νέοι πάσσαλοι προς δοκιμή" } },
+  { src: g2, alt: { en: "New bollards awaiting test", el: "Νέες δέστρες προς δοκιμή" } },
   { src: g3, alt: { en: "Load monitoring display", el: "Οθόνη παρακολούθησης φορτίου" } },
   { src: g4, alt: { en: "Anchor bolts on the test bed", el: "Κοχλίες αγκύρωσης στην κλίνη δοκιμών" } },
-  { src: inhouseInline, alt: { en: "Bollard on the test bed", el: "Πάσσαλος στην κλίνη δοκιμών" } },
+  { src: inhouseInline, alt: { en: "Bollard on the test bed", el: "Δέστρα στην κλίνη δοκιμών" } },
   { src: testcentre, alt: { en: "Test Centre hall", el: "Αίθουσα Κέντρου Δοκιμών" } },
 ];
 
