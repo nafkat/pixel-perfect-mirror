@@ -149,7 +149,10 @@ export const chapters: Chapter[] = [
       ],
     },
     bigNumber: "250t",
-    bigLabel: { en: "Beyond rated capacity, on request and within the 250-tonne limit.", el: "Πάνω από την ονομαστική ικανότητα, κατόπιν αιτήματος και εντός του ορίου των 250 τόνων." },
+    bigLabel: {
+      en: "Maximum test load",
+      el: "Μέγιστο φορτίο δοκιμής"
+    },
   },
 ];
 
